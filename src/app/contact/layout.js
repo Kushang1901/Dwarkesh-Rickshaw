@@ -24,16 +24,29 @@ export const metadata = {
   openGraph: {
     title: "Contact & WhatsApp Booking | Dwarkesh Riksha Dwarka",
     description:
-      "Direct WhatsApp and phone booking with Ashokbhai Chavda at Teen Batti Chowk, Dwarka. Call +91 99981 51725.",
+      "Direct WhatsApp and phone booking with Ashokbhai Chavda at Teen Batti Chowk, Dwarka. Call or WhatsApp +91 99981 51725 for instant tour booking.",
     url: `${SITE_URL}/contact`,
+    siteName: "Dwarkesh Riksha",
+    locale: "en_IN",
+    alternateLocale: ["hi_IN", "gu_IN"],
+    type: "website",
     images: [
       {
         url: "/og-image.jpg",
+        secureUrl: `${SITE_URL}/og-image.jpg`,
         width: 1200,
         height: 630,
         alt: "Contact Dwarkesh Riksha Dwarka",
+        type: "image/jpeg",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact & WhatsApp Booking | Dwarkesh Riksha Dwarka",
+    description:
+      "Direct WhatsApp and phone booking with Ashokbhai Chavda at Teen Batti Chowk, Dwarka. Call +91 99981 51725.",
+    images: [`${SITE_URL}/og-image.jpg`],
   },
 };
 

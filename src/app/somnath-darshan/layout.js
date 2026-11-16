@@ -29,16 +29,29 @@ export const metadata = {
   openGraph: {
     title: "Dwarka to Somnath Darshan Coastal Tour | Dwarkesh Riksha",
     description:
-      "Journey along Saurashtra's coastal trail from Dwarka to the first Jyotirlinga at Somnath. Auto Ricksha & 4-Wheeler Car options available.",
+      "Journey along Saurashtra's coastal trail from Dwarka to the first Jyotirlinga at Somnath. Harsiddhi Temple, Mul Dwarka, Porbandar, Bhalka Tirth. Auto Ricksha & 4-Wheeler Car options available.",
     url: `${SITE_URL}/somnath-darshan`,
+    siteName: "Dwarkesh Riksha",
+    locale: "en_IN",
+    alternateLocale: ["hi_IN", "gu_IN"],
+    type: "website",
     images: [
       {
         url: "/og-image.jpg",
+        secureUrl: `${SITE_URL}/og-image.jpg`,
         width: 1200,
         height: 630,
-        alt: "Dwarka to Somnath Darshan Coastal Tour",
+        alt: "Dwarka to Somnath Darshan Coastal Tour - Dwarkesh Riksha",
+        type: "image/jpeg",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Dwarka to Somnath Darshan Coastal Tour | Dwarkesh Riksha",
+    description:
+      "Journey along Saurashtra's coastal trail from Dwarka to the first Jyotirlinga at Somnath. Auto Ricksha & 4-Wheeler Car options available.",
+    images: [`${SITE_URL}/og-image.jpg`],
   },
 };
 

@@ -65,29 +65,45 @@ export const metadata = {
       "Complete Dwarka Darshan (8 sacred places) & Somnath coastal tour. Auto Riksha & 4-Wheeler Car available as per family size. Direct booking with Ashokbhai Chavda at Teen Batti Chowk, Dwarka.",
     url: SITE_URL,
     siteName: "Dwarkesh Riksha",
+    locale: "en_IN",
+    alternateLocale: ["hi_IN", "gu_IN"],
+    type: "website",
     images: [
       {
         url: "/og-image.jpg",
+        secureUrl: `${SITE_URL}/og-image.jpg`,
         width: 1200,
         height: 630,
         alt: "Dwarkesh Riksha - Dwarka & Somnath Darshan Tour Service",
+        type: "image/jpeg",
       },
       {
         url: "/logo.jpg",
+        secureUrl: `${SITE_URL}/logo.jpg`,
         width: 1024,
         height: 1024,
         alt: "Dwarkesh Riksha Official Logo",
+        type: "image/jpeg",
       },
     ],
-    locale: "en_IN",
-    type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Dwarkesh Riksha | Dwarka & Somnath Darshan Tour Service",
     description:
       "Complete 8 sacred places Dwarka Darshan & Somnath tour by Auto Riksha and 4-Wheeler Car. Teen Batti Chowk, Dwarka. Book on WhatsApp.",
-    images: ["/og-image.jpg"],
+    images: [`${SITE_URL}/og-image.jpg`],
+  },
+  verification: {
+    other: {
+      "msvalidate.01": "8CA0B8636020035C1FAD4EF19EE7540D",
+    },
+  },
+  other: {
+    "geo.region": "IN-GJ",
+    "geo.placename": "Dwarka, Gujarat, India",
+    "geo.position": "22.2442;68.9685",
+    "ICBM": "22.2442, 68.9685",
   },
   icons: {
     icon: [

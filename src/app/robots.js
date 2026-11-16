@@ -6,11 +6,16 @@ export default function robots() {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/_next/"],
+        disallow: ["/api/"],
       },
-      // Explicitly allow AI search crawlers for GEO (Generative Engine Optimization) & AI SEO
+      // Explicitly allow Bing and search engine crawlers & AI search agents
       {
         userAgent: [
+          "Bingbot",
+          "msnbot",
+          "BingPreview",
+          "AdIdxBot",
+          "Googlebot",
           "GPTBot",
           "ChatGPT-User",
           "PerplexityBot",
@@ -18,8 +23,6 @@ export default function robots() {
           "Google-Extended",
           "Amazonbot",
           "Applebot",
-          "Bingbot",
-          "Googlebot",
         ],
         allow: "/",
       },
