@@ -5,10 +5,15 @@ import {
 } from "@/utils/seoStructuredData";
 
 export const metadata = {
-  title: "Dwarka to Somnath Darshan Coastal Tour | Car & Riksha Package",
+  title: "Dwarka to Somnath Darshan Coastal Tour | Gujarat Pilgrimage Service",
   description:
-    "Coastal highway pilgrimage from Dwarka to Somnath Jyotirling. Visit Harsiddhi Temple, Mul Dwarka, Sudama Temple, Gandhi Birthplace (Kirti Mandir), and Bhalka Tirth. Comfortable 4-wheeler cars and rickshaws.",
+    "Coastal highway pilgrimage from Dwarka to Somnath Jyotirling in Gujarat. Visit Harsiddhi Temple, Mul Dwarka, Sudama Temple, Gandhi Birthplace (Kirti Mandir), and Bhalka Tirth. Comfortable 4-wheeler cars and rickshaws.",
   keywords: [
+    "Dwarka",
+    "Dwarka to Somnath pilgrimage service",
+    "Dwarka tour service in Gujarat",
+    "Gujarat coastal pilgrimage tour",
+    "Saurashtra Jyotirlinga tour",
     "Dwarka Riksha",
     "Dwarkesh Riksha",
     "Dwarka Tour Service",

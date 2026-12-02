@@ -5,14 +5,20 @@ import {
 } from "@/utils/seoStructuredData";
 
 export const metadata = {
-  title: "Dwarka Darshan Tour (8 Sacred Places) | Auto Riksha & Car Service",
+  title: "Dwarka Darshan Tour (8 Sacred Places) | Dwarka Pilgrimage Service",
   description:
-    "Complete 8 places Dwarka Darshan tour package: Nageshwar Jyotirling, Bet Dwarka, Gopi Talab, Rukmini Temple, Shivrajpur Blue Flag Beach, and Bhadkeshwar Mahadev. Daily morning & afternoon shifts.",
+    "Complete 8 places Dwarka Darshan tour & Dwarka pilgrimage service in Gujarat: Nageshwar Jyotirling, Bet Dwarka, Gopi Talab, Rukmini Temple, Shivrajpur Blue Flag Beach, and Bhadkeshwar Mahadev. Auto Riksha & 4-Wheeler Car available daily.",
   keywords: [
+    "Dwarka",
+    "Dwarka pilgrimage service",
+    "Dwarka tour service in Gujarat",
     "Dwarka Riksha",
     "Dwarkesh Riksha",
     "Dwarka Tour Service",
     "Dwarkesh Riksha Service",
+    "Dwarka local sightseeing",
+    "Dwarka 8 sacred places pilgrimage",
+    "Dwarka temple tour Gujarat",
     "Ashokbhai Chavda",
     "Ashokbhai Chavda Dwarka",
     "Dwarka Darshan",

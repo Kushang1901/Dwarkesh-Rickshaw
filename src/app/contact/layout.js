@@ -1,10 +1,15 @@
 import { getBreadcrumbSchema, SITE_URL } from "@/utils/seoStructuredData";
 
 export const metadata = {
-  title: "Contact Ashokbhai Chavda | Dwarkesh Riksha Service",
+  title: "Contact Ashokbhai Chavda | Dwarka Pilgrimage & Tour Service",
   description:
-    "Contact Dwarkesh Riksha Service directly with Ashokbhai Chavda. Stand location: Teen Batti Chowk, Dwarka, Gujarat. Call or WhatsApp +91 99981 51725 for instant tour booking.",
+    "Contact Dwarkesh Riksha — Dwarka Pilgrimage & Tour Service in Gujarat directly with Ashokbhai Chavda. Stand location: Teen Batti Chowk, Dwarka, Gujarat. Call or WhatsApp +91 99981 51725 for instant tour booking.",
   keywords: [
+    "Dwarka",
+    "Dwarka pilgrimage service contact",
+    "Dwarka tour service in Gujarat booking",
+    "Dwarka Gujarat tour guide contact",
+    "Dwarka Teen Batti Chowk riksha",
     "Dwarka Riksha",
     "Dwarkesh Riksha",
     "Dwarka Tour Service",

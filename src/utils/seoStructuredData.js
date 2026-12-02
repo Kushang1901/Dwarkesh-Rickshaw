@@ -14,6 +14,8 @@ export function getBusinessSchema() {
     name: "Dwarkesh Riksha & Tour Service",
     alternateName: [
       "Dwarkesh Riksha",
+      "Dwarka Pilgrimage Service",
+      "Dwarka Tour Service in Gujarat",
       "Dwarka Riksha",
       "Dwarka Tour Service",
       "Dwarkesh Riksha Service",
@@ -24,7 +26,17 @@ export function getBusinessSchema() {
       "Dwarka Tour Travels",
     ],
     keywords:
-      "Dwarka Riksha, Dwarkesh Riksha, Dwarka Tour Service, Dwarkesh Riksha Service, Ashokbhai Chavda, Ashokbhai Chavda Dwarka, Dwarka Darshan Auto Riksha",
+      "Dwarka, Dwarka pilgrimage service, Dwarka tour service in Gujarat, Dwarka Riksha, Dwarkesh Riksha, Dwarka Tour Service, Dwarkesh Riksha Service, Ashokbhai Chavda, Ashokbhai Chavda Dwarka, Dwarka Darshan Auto Riksha, Dwarka Gujarat tour package",
+    knowsAbout: [
+      "Dwarka Pilgrimage Service",
+      "Dwarka Tour Service in Gujarat",
+      "Dwarka Darshan 8 Sacred Places",
+      "Bet Dwarka Tour",
+      "Nageshwar Jyotirlinga Darshan",
+      "Somnath Coastal Pilgrimage",
+      "Dwarka Auto Rickshaw Service",
+      "Dwarka 4-Wheeler Car Rental",
+    ],
     url: SITE_URL,
     logo: `${SITE_URL}/logo.jpg`,
     image: [
@@ -114,6 +126,7 @@ export function getBusinessSchema() {
     },
     sameAs: [
       OWNER_INFO.googleMapsUrl,
+      OWNER_INFO.justdialProfileUrl,
       "https://wa.me/919998151725",
     ],
   };
