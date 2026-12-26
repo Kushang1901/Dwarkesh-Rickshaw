@@ -100,7 +100,6 @@ export default function HeroSlider() {
 
   const [index, setIndex] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(true);
-  const [isPaused, setIsPaused] = useState(false);
   const touchStartX = useRef(null);
   const isJumpingRef = useRef(false);
 
@@ -109,8 +108,8 @@ export default function HeroSlider() {
   const goNext = useCallback(() => {
     if (isJumpingRef.current) return;
     setIsTransitioning(true);
-    setIndex((prev) => prev + 1);
-  }, []);
+    setIndex((prev) => (prev >= total ? prev : prev + 1));
+  }, [total]);
 
   const goPrev = useCallback(() => {
     if (isJumpingRef.current) return;
@@ -137,19 +136,19 @@ export default function HeroSlider() {
     setIndex(targetIdx);
   };
 
-  const handleTransitionEnd = () => {
+  const handleTransitionEnd = (e) => {
+    if (e.target !== e.currentTarget || e.propertyName !== "transform") return;
     if (index >= total) {
       setIsTransitioning(false);
       setIndex(0);
     }
   };
 
-  // Smooth auto-advance right-to-left every 4.5 seconds
+  // Continuous smooth auto-advance right-to-left every 4.5 seconds
   useEffect(() => {
-    if (isPaused) return;
     const timer = setInterval(goNext, 4500);
     return () => clearInterval(timer);
-  }, [isPaused, goNext]);
+  }, [goNext]);
 
   const handleTouchStart = (e) => {
     touchStartX.current = e.touches[0].clientX;
@@ -165,8 +164,6 @@ export default function HeroSlider() {
 
   return (
     <section
-      onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
       className="hero-slider-section"
@@ -217,7 +214,7 @@ export default function HeroSlider() {
               <img
                 src={slide.image}
                 alt={slide.alt}
-                loading={slideIdx === 0 ? "eager" : "lazy"}
+                loading="eager"
                 decoding="async"
                 fetchPriority={slideIdx === 0 ? "high" : "auto"}
                 style={{
