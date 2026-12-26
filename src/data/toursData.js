@@ -39,7 +39,7 @@ export const DWARKA_DARSHAN = {
       id: "nageshwar",
       name: "Nageswar Jyotirling",
       nameHindi: "नागेश्वर ज्योतिर्लिंग",
-      image: "/Dwarka-darshan/nageshwar.jpg",
+      image: "/Dwarka-darshan/nageshwar.webp",
       category: "Sacred Temple",
       description:
         "One of the 12 sacred Jyotirlingas of Lord Shiva. Features a towering 80-foot statue of Lord Shiva in seated posture and divine underground sanctum.",
@@ -52,7 +52,7 @@ export const DWARKA_DARSHAN = {
       id: "gopi-talab",
       name: "Gopi Talab",
       nameHindi: "गोपी तालाब",
-      image: "/Dwarka-darshan/gopitalav.jpg",
+      image: "/Dwarka-darshan/gopitalav.webp",
       category: "Holy Lake",
       description:
         "The sacred pond where Gopis united with Lord Krishna during Raas Leela. Famed for its smooth yellow-white clay known as Gopi Chandan.",
@@ -65,7 +65,7 @@ export const DWARKA_DARSHAN = {
       id: "bet-dwarka",
       name: "Bet Dwarka",
       nameHindi: "बेट द्वारका",
-      image: "/Dwarka-darshan/beyt-dwk.jpg",
+      image: "/Dwarka-darshan/beyt-dwk.webp",
       category: "Island & Residence",
       description:
         "The historic island residence of Lord Krishna (Shankhodhar). Reached via the magnificent Sudarshan Setu cable bridge or scenic ferry ride from Okha.",
@@ -78,7 +78,7 @@ export const DWARKA_DARSHAN = {
       id: "rukmani-temple",
       name: "Rukmani Temple",
       nameHindi: "रुक्मणी मंदिर",
-      image: "/Dwarka-darshan/rukmani_temple.jpg",
+      image: "/Dwarka-darshan/rukmani_temple.webp",
       category: "Ancient Shrine",
       description:
         "2,500-year-old architectural marvel dedicated to Goddess Rukmini, Lord Krishna's chief queen, featuring intricate mythological stone carvings.",
@@ -91,7 +91,7 @@ export const DWARKA_DARSHAN = {
       id: "shivrajpur-beach",
       name: "Shivrajpur Beach",
       nameHindi: "शिवराजपुर बीच",
-      image: "/Dwarka-darshan/shivrajpur.jpg",
+      image: "/Dwarka-darshan/shivrajpur.webp",
       category: "Blue Flag Beach",
       description:
         "Internationally certified Blue Flag beach known for crystal-clear turquoise waters, white sand, clean shores, and thrilling water adventures.",
@@ -104,7 +104,7 @@ export const DWARKA_DARSHAN = {
       id: "bhadkeshwar-mahadev",
       name: "Bhadkeshwar Mahadev",
       nameHindi: "भड़केश्वर महादेव",
-      image: "/Dwarka-darshan/bhadkeshwar_temple.jpg",
+      image: "/Dwarka-darshan/bhadkeshwar_temple.webp",
       category: "Sea Cliff Temple",
       description:
         "Perched atop a natural rock hillock surrounded on all three sides by the roaring Arabian Sea. The temple sanctum is naturally bathed by high sea tides during monsoon.",
@@ -117,7 +117,7 @@ export const DWARKA_DARSHAN = {
       id: "sunset-point",
       name: "Sunset Point",
       nameHindi: "सनसेट पोइन्ट",
-      image: "/Dwarka-darshan/sunset.jpg",
+      image: "/Dwarka-darshan/sunset.webp",
       category: "Viewpoint",
       description:
         "Breathtaking coastal cliff edge overlooking the endless western sea horizon, offering golden panoramic views of the Arabian Sea sunset.",
@@ -130,7 +130,7 @@ export const DWARKA_DARSHAN = {
       id: "gayatri-temple",
       name: "Gayatri Temple & Geeta Mandir",
       nameHindi: "गायत्री मंदिर एवं गीता मंदिर",
-      image: "/Dwarka-darshan/gayatri_temple.jpg",
+      image: "/Dwarka-darshan/gayatri_temple.webp",
       category: "Sacred Temple",
       description:
         "Sacred seaside temple complex dedicated to Goddess Gayatri (Veda Mata) and the revered Gita Mandir with divine verses of the Bhagavad Gita on marble walls overlooking the ocean.",
@@ -147,7 +147,7 @@ export const DWARKA_CENTRAL_SHRINES = [
     id: "dwarkadhish-temple",
     name: "Shree Dwarkadhish Temple (Jagat Mandir)",
     nameHindi: "श्री द्वारकाधीश जगत मंदिर",
-    image: "/Dwarka-darshan/Dwarka_temple.jpg",
+    image: "/Dwarka-darshan/Dwarka_temple.webp",
     category: "Main Pilgrimage Shrine",
     description:
       "The supreme 2,200+ year-old 5-storey spire temple dedicated to Lord Krishna, King of Dwarka. Crowned with the sacred 52-yard flag (Dhwaja) fluttering majestically over the Arabian Sea.",
@@ -159,7 +159,7 @@ export const DWARKA_CENTRAL_SHRINES = [
     id: "gomti-ghat",
     name: "Sacred Gomti Ghat & Sangam",
     nameHindi: "गोमती घाट एवं संगम",
-    image: "/Dwarka-darshan/gomti-ghat.jpg",
+    image: "/Dwarka-darshan/gomti-ghat.webp",
     category: "Holy Bathing Ghat",
     description:
       "The divine confluence where the sacred Gomti River meets the Arabian Sea. Devotees take holy snan (spiritual bath) on the 56 steps before proceeding for Darshan.",
@@ -178,13 +178,13 @@ export const SOMNATH_DARSHAN = {
   timings: ["07:30 AM", "09:30 AM", "03:30 PM"],
   pricingNote: "4-Wheeler Car & Auto Riksha as per Number of Persons • Flexible Timing",
   description:
-    "Follow the holy trail along Gujarat's western coastline. Journey from Dwarka to the first Jyotirlinga at Somnath in a comfortable 4-wheeler car or rickshaw as per your group size, visiting legendary coastal shrines and Mahatma Gandhi's birthplace along the route.",
+    "Follow the holy trail along Gujarat's western coastline. Journey from Dwarka to the first Jyotirlinga at Somnath by 4-wheeler car or rickshaw based on your group size, visiting coastal shrines and Mahatma Gandhi's birthplace along the way.",
   places: [
     {
       id: "harsiddhi-temple",
       name: "Harsiddhi Temple",
       nameHindi: "हरसिद्धि मंदिर",
-      image: "/somnath-darshan/harshiddhi.jpg",
+      image: "/somnath-darshan/harshiddhi.webp",
       category: "Kuldevi Shaktipeeth",
       description:
         "Sacred hilltop and foothill temple of Goddess Harsiddhi (Mata Ambaji) at Miyani, revered by King Vikramaditya and coastal sea mariners for centuries.",
@@ -197,7 +197,7 @@ export const SOMNATH_DARSHAN = {
       id: "mul-dwarka",
       name: "Mul Dwarka",
       nameHindi: "मुल द्वारका",
-      image: "/somnath-darshan/mul-dwarka.jpg",
+      image: "/somnath-darshan/mul-dwarka.webp",
       category: "Historic Pilgrimage",
       description:
         "The original coastal landing spot where Lord Krishna and Yadavs first set foot before establishing Devbhumi Dwarka. Features an ancient well and temple complex.",
@@ -210,7 +210,7 @@ export const SOMNATH_DARSHAN = {
       id: "sudama-temple",
       name: "Sudama Temple",
       nameHindi: "सुदामा मंदिर",
-      image: "/somnath-darshan/sudama-temple.jpg",
+      image: "/somnath-darshan/sudama-temple.webp",
       category: "Friendship Shrine",
       description:
         "The world's only notable temple dedicated to Sudama, the beloved childhood friend and supreme devotee of Lord Krishna, celebrating true selfless friendship.",
@@ -223,7 +223,7 @@ export const SOMNATH_DARSHAN = {
       id: "gandhi-birth-place",
       name: "Gandhi Birth Place (Kirti Mandir)",
       nameHindi: "गांधी जन्म स्थान",
-      image: "/somnath-darshan/gandhi-birth-place.jpg",
+      image: "/somnath-darshan/gandhi-birth-place.webp",
       category: "National Memorial",
       description:
         "Kirti Mandir, the ancestral house where Mahatma Gandhi was born on 2nd October 1869. Includes a peaceful museum, photo gallery, and library.",
@@ -236,7 +236,7 @@ export const SOMNATH_DARSHAN = {
       id: "bhalka-tirth",
       name: "Bhalka Tirth",
       nameHindi: "भालका तीर्थ",
-      image: "/somnath-darshan/bhalka-tirth.jpg",
+      image: "/somnath-darshan/bhalka-tirth.webp",
       category: "Sacred Dehotsarg",
       description:
         "The deeply holy spot under a banyan tree where Lord Krishna rested his divine form and completed his earthly incarnation (Dwapar Yuga).",
@@ -249,7 +249,7 @@ export const SOMNATH_DARSHAN = {
       id: "somnath-temple",
       name: "Somnath Jyotirling",
       nameHindi: "सोमनाथ ज्योतिर्लिंग",
-      image: "/somnath-darshan/somnath-temple.jpg",
+      image: "/somnath-darshan/somnath-temple.webp",
       category: "First Jyotirlinga",
       description:
         "The eternal shrine of Lord Shiva, revered as the foremost among the 12 Jyotirlingas. Stands grandly at the confluence of oceans, known as 'The Shrine Eternal'.",
@@ -264,31 +264,31 @@ export const SOMNATH_DARSHAN = {
 export const WHY_CHOOSE_US = [
   {
     title: "Riksha & 4-Wheeler Car Service",
-    description: "For visiting places, both Auto Rickshaw and 4-Wheeler Car/Taxi services are provided as per the respected number of persons in your family.",
+    description: "Both Auto Rickshaw and 4-Wheeler Car/Taxi options are available depending on your family or group size.",
     icon: "Car",
   },
   {
     title: "Experienced Local Drivers",
-    description: "Over 10+ years of local driving expertise, guiding thousands of pilgrims with polite hospitality and in-depth shrine knowledge.",
+    description: "10+ years of local driving experience in Dwarka, helping families visit every temple comfortably with local route knowledge.",
     icon: "ShieldCheck",
   },
   {
     title: "Punctual Temple Timings",
-    description: "Scheduled to match morning and afternoon temple aarti, puja slots, and sunset hours perfectly.",
+    description: "Routes are timed around morning and afternoon temple aarti, puja slots, and sunset hours.",
     icon: "Clock",
   },
   {
     title: "Clean, Well-Maintained Vehicles",
-    description: "Clean interiors, comfortable seating, reliable suspension, and ample space for day packs and luggage.",
-    icon: "Sparkles",
+    description: "Clean interiors, comfortable seating, and enough space for day bags and luggage.",
+    icon: "ShieldCheck",
   },
   {
-    title: "No Hidden Costs & Direct Owner Booking",
-    description: "Book directly with our stand on WhatsApp. Honest local pricing with zero middleman or broker commission.",
+    title: "Transparent Direct Pricing",
+    description: "Book directly with our stand on WhatsApp. Honest local fares with no middleman or broker commission.",
     icon: "Coins",
   },
   {
-    title: "Convenient Doorstep & Stand Pickup",
+    title: "Doorstep & Stand Pickup",
     description: "Pickup available from Teen Batti Chowk, Dwarka Railway Station, or your hotel doorstep.",
     icon: "MapPin",
   },
@@ -407,7 +407,7 @@ export const JUSTDIAL_REVIEWS = [
 export const FAQS = [
   {
     q: "Is 4-wheeler (Car / Taxi) service available for visiting places?",
-    a: "Yes! Along with our signature Auto Rickshaw service, comfortable 4-Wheeler Car / Taxi service is readily provided according to the respected number of persons in your group. Whether you are 2 people or a large family, we arrange the right vehicle.",
+    a: "Yes! Along with our Auto Rickshaw service, we also arrange comfortable 4-Wheeler Cars / Taxis based on your group size. Whether you are 2 people or a large family, we'll arrange the right vehicle.",
   },
   {
     q: "How are vehicles assigned as per number of persons?",
@@ -415,7 +415,7 @@ export const FAQS = [
   },
   {
     q: "How do I book a tour with Dwarkesh Riksha & Tour Service?",
-    a: "Simply click the 'Book on WhatsApp' button on this site. Select your tour (Dwarka or Somnath Darshan), choose your travel date, shift, number of passengers, and vehicle preference. The site formats your request into a neat WhatsApp message sent directly to our booking desk (+91 99981 51725).",
+    a: "Just click 'Book on WhatsApp', pick your tour (Dwarka or Somnath Darshan), date, shift, and number of passengers. Your details open directly in WhatsApp so you can send them to +91 99981 51725.",
   },
   {
     q: "What are the timings for Dwarka Darshan?",

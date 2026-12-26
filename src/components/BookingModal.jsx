@@ -132,7 +132,7 @@ export default function BookingModal() {
               }}
             >
               <Sparkles size={12} />
-              PRE-FORMATTED WHATSAPP BOOKING
+              QUICK WHATSAPP BOOKING
             </div>
             <h2
               style={{
@@ -145,7 +145,7 @@ export default function BookingModal() {
               Book with {OWNER_INFO.businessName}
             </h2>
             <p style={{ fontSize: "0.875rem", color: "#64748b", marginTop: "2px" }}>
-              Direct driver confirmation • Instant WhatsApp booking
+              Direct confirmation from Ashokbhai on WhatsApp
             </p>
           </div>
           <button
@@ -384,7 +384,7 @@ export default function BookingModal() {
             >
               <Info size={15} color="#2563eb" style={{ flexShrink: 0 }} />
               <span>
-                For visiting places, <strong>4-wheeler service is provided along with rickshaw</strong> as per the respected number of persons in your group.
+                We provide both <strong>auto-rickshaws and 4-wheeler cars</strong> based on your group size.
               </span>
             </div>
           </div>
@@ -541,7 +541,7 @@ export default function BookingModal() {
               marginTop: "10px",
             }}
           >
-            Direct communication • No advance payment required online • Pay after tour
+            No advance online payment required • Pay after your tour
           </p>
         </form>
       </div>

@@ -39,7 +39,7 @@ export default function ContactPage() {
           style={{
             position: "absolute",
             inset: 0,
-            backgroundImage: "url('/hero-bg-4.jpg')",
+            backgroundImage: "url('/hero-bg-4.webp')",
             backgroundSize: "cover",
             backgroundPosition: "center 65%",
             backgroundRepeat: "no-repeat",
@@ -76,7 +76,7 @@ export default function ContactPage() {
               Contact Us &amp; Find Our Stand
             </h1>
             <p style={{ fontSize: "1.05rem", color: "#475569", lineHeight: 1.65, maxWidth: "700px", margin: "0 auto 28px" }}>
-              Our official stand is situated at <strong>Teen Batti Chowk, Dwarka</strong>. Both Auto Rickshaw and 4-Wheeler Car services are provided as per the respected number of persons in your family. Call or message us on WhatsApp for bookings or hotel doorstep pickup.
+              Our stand is located at <strong>Teen Batti Chowk, Dwarka</strong>. Both Auto Rickshaw and 4-Wheeler Car options are available based on your family or group size. Call or message us on WhatsApp for bookings or hotel pickup.
             </p>
 
             {/* Quick Hero Actions */}
@@ -87,7 +87,7 @@ export default function ContactPage() {
                 style={{ padding: "14px 28px", fontSize: "0.95rem", borderRadius: "12px" }}
               >
                 <MessageCircle size={18} />
-                Book Tour (Open Pop-up)
+                Book Tour on WhatsApp
               </button>
               <a
                 href={`tel:+91${OWNER_INFO.phone.replace(/\s+/g, "")}`}
@@ -164,7 +164,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <div style={{ fontSize: "0.75rem", fontWeight: 700, color: "#64748b", textTransform: "uppercase" }}>
-                        Call / WhatsApp (Mobail Nobar)
+                        Call / WhatsApp
                       </div>
                       <a
                         href={`tel:+91${OWNER_INFO.phone.replace(/\s+/g, "")}`}
@@ -231,7 +231,7 @@ export default function ContactPage() {
                         Auto Riksha &amp; 4-Wheeler Car / Cab
                       </div>
                       <div style={{ fontSize: "0.8125rem", color: "#64748b", marginTop: "2px" }}>
-                        For visiting places, 4-wheeler car service is provided along with rickshaw as per the respected number of persons.
+                        Auto rickshaws and 4-wheeler cars available based on your family or group size.
                       </div>
                     </div>
                   </div>

@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { OWNER_INFO, DWARKA_DARSHAN, SOMNATH_DARSHAN } from "@/data/toursData";
-import { Phone, MessageCircle, MapPin, Clock, Search, ShieldCheck, Compass } from "lucide-react";
+import { Phone, MessageCircle, MapPin, Clock, Globe, Star } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -48,6 +48,8 @@ export default function Footer() {
                   alt="Dwarkesh Riksha & Tour Service Logo"
                   width={44}
                   height={44}
+                  loading="lazy"
+                  decoding="async"
                   style={{
                     width: "100%",
                     height: "100%",
@@ -68,7 +70,7 @@ export default function Footer() {
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: "8px", alignItems: "flex-start" }}>
               <div style={{ display: "inline-flex", alignItems: "center", gap: "6px", backgroundColor: "#fffbeb", padding: "6px 12px", borderRadius: "9999px", border: "1px solid #fde68a", fontSize: "0.8rem", color: "#b45309", fontWeight: 600 }}>
-                <span>🌐 Official Website:</span>
+                <Globe size={13} color="#b45309" />
                 <span style={{ color: "#b45309" }}>dwarkadarshantour.com</span>
               </div>
               <a
@@ -89,7 +91,8 @@ export default function Footer() {
                   textDecoration: "none",
                 }}
               >
-                <span>⭐ Justdial: <strong>4.3 ★ Rating (17+ Reviews)</strong></span>
+                <Star size={13} fill="#c2410c" color="#c2410c" />
+                <span>Justdial: <strong>4.3 Rating (17+ Reviews)</strong></span>
               </a>
             </div>
           </div>

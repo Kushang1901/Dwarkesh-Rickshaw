@@ -5,6 +5,7 @@ import Link from "next/link";
 import { OWNER_INFO, DWARKA_DARSHAN, SOMNATH_DARSHAN, WHY_CHOOSE_US, TESTIMONIALS, FAQS } from "@/data/toursData";
 import { useBooking } from "@/context/BookingContext";
 import ReviewsMarquee from "@/components/ReviewsMarquee";
+import HeroSlider from "@/components/HeroSlider";
 import {
   Phone,
   MessageCircle,
@@ -18,7 +19,18 @@ import {
   ArrowRight,
   Sparkles,
   Car,
+  Coins,
+  Compass,
 } from "lucide-react";
+
+const WHY_ICON_MAP = {
+  Car,
+  ShieldCheck,
+  Clock,
+  Coins,
+  MapPin,
+  Sparkles,
+};
 
 export default function HomePage() {
   const { openBooking } = useBooking();
@@ -30,145 +42,15 @@ export default function HomePage() {
 
   return (
     <div>
-      {/* HERO SECTION */}
-      <section
-        style={{
-          position: "relative",
-          backgroundColor: "#ffffff",
-          borderBottom: "1px solid #e2e8f0",
-          paddingTop: "68px",
-          paddingBottom: "90px",
-          minHeight: "560px",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          overflow: "hidden",
-        }}
-      >
-        {/* Background Sketch Layer - Covers Full Hero Section Completely */}
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            backgroundImage: "url('/hero-bg-sketch.webp')",
-            backgroundSize: "cover",
-            backgroundPosition: "center 12%",
-            backgroundRepeat: "no-repeat",
-            opacity: 0.82,
-            pointerEvents: "none",
-          }}
-        />
-
-        {/* Soft Central Radial Halo for Text Contrast with Seamless Bottom Fade */}
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            background:
-              "radial-gradient(ellipse 95% 80% at 50% 45%, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0.65) 50%, rgba(255, 255, 255, 0.15) 100%)",
-            pointerEvents: "none",
-          }}
-        />
-
-        <div className="container" style={{ position: "relative", zIndex: 2, textAlign: "center" }}>
-          <div style={{ maxWidth: "860px", margin: "0 auto" }}>
-            {/* Badge */}
-            <div
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: "8px",
-                padding: "8px 18px",
-                borderRadius: "9999px",
-                backgroundColor: "#fffbeb",
-                border: "1px solid #fef3c7",
-                fontSize: "0.875rem",
-                fontWeight: 700,
-                color: "#b45309",
-                marginBottom: "20px",
-              }}
-            >
-              <Car size={15} color="#b45309" />
-              <span>Dwarkesh Riksha Service • Ashokbhai Chavda • {OWNER_INFO.location}</span>
-            </div>
-
-            {/* Headline */}
-            <h1
-              style={{
-                fontSize: "clamp(2.3rem, 4.4vw, 3.6rem)",
-                fontWeight: 900,
-                color: "#0f172a",
-                lineHeight: 1.15,
-                letterSpacing: "-0.03em",
-                marginBottom: "16px",
-              }}
-            >
-              Dwarkesh Riksha &amp; Tour Service | Dwarka Darshan
-            </h1>
-
-            {/* Subheading with Hindi emphasis */}
-            <div
-              style={{
-                fontSize: "1.25rem",
-                fontWeight: 700,
-                color: "#b45309",
-                marginBottom: "20px",
-              }}
-            >
-              द्वारका दर्शन (8 पवित्र स्थल) एवं सोमनाथ दर्शन टूर सेवा • द्वारकेश रिक्शा
-            </div>
-
-            <p
-              style={{
-                fontSize: "1.08rem",
-                color: "#475569",
-                lineHeight: 1.7,
-                maxWidth: "760px",
-                margin: "0 auto 32px",
-              }}
-            >
-              Welcome to Devbhumi Dwarka! <strong>Dwarkesh Riksha Service</strong>, operated directly by <strong>Ashokbhai Chavda</strong> at Teen Batti Chowk, is your premier <strong>Dwarka Riksha</strong> and local <strong>Dwarka Tour Service</strong>. Enjoy clean, punctual, and well-guided pilgrimage tours covering sacred Jyotirlingas, coastal temples, and scenic beaches. For visiting places, <strong>4-wheeler car service is provided along with rickshaw as per the respected number of persons</strong> in your family.
-            </p>
-
-            {/* Action Buttons */}
-            <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "14px", alignItems: "center", marginBottom: "28px" }}>
-              <button
-                onClick={() => openBooking("Dwarka Darshan")}
-                className="btn-whatsapp"
-                style={{
-                  padding: "15px 32px",
-                  fontSize: "1.05rem",
-                  borderRadius: "12px",
-                }}
-              >
-                <MessageCircle size={20} />
-                Book on WhatsApp Now
-              </button>
-
-              <a
-                href={`tel:+91${OWNER_INFO.phone.replace(/\s+/g, "")}`}
-                className="btn-outline"
-                style={{
-                  padding: "14px 26px",
-                  fontSize: "1.05rem",
-                  borderRadius: "12px",
-                  backgroundColor: "#ffffff",
-                }}
-              >
-                <Phone size={18} color="#2563eb" />
-                Call {OWNER_INFO.phoneFormatted}
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* HERO SECTION SLIDER */}
+      <HeroSlider />
 
       {/* SECTION: TWO MAIN DARSHAN PACKAGES */}
       <section style={{ padding: "72px 0", backgroundColor: "#f8fafc", borderBottom: "1px solid #e2e8f0" }}>
         <div className="container">
           <div style={{ textAlign: "center", maxWidth: "700px", margin: "0 auto 48px" }}>
             <span className="section-tag">
-              <Sparkles size={13} /> OFFICIAL TOUR PACKAGES
+              <Compass size={13} /> TOUR PACKAGES
             </span>
             <h2 className="section-title">
               Choose Your Pilgrimage Package
@@ -231,7 +113,7 @@ export default function HomePage() {
                 {/* Fleet provision notice */}
                 <div style={{ display: "inline-flex", alignItems: "center", gap: "6px", fontSize: "0.8rem", color: "#15803d", fontWeight: 700, backgroundColor: "#f0fdf4", border: "1px solid #bbf7d0", padding: "5px 10px", borderRadius: "6px", marginTop: "12px" }}>
                   <Car size={14} color="#15803d" />
-                  <span>Auto Riksha &amp; 4-Wheeler Car provided as per number of persons</span>
+                  <span>Auto Riksha &amp; 4-Wheeler Car available by group size</span>
                 </div>
 
                 {/* Shifts info */}
@@ -340,7 +222,7 @@ export default function HomePage() {
                 {/* Fleet provision notice */}
                 <div style={{ display: "inline-flex", alignItems: "center", gap: "6px", fontSize: "0.8rem", color: "#0369a1", fontWeight: 700, backgroundColor: "#f0f9ff", border: "1px solid #bae6fd", padding: "5px 10px", borderRadius: "6px", marginTop: "12px" }}>
                   <Car size={14} color="#0369a1" />
-                  <span>4-Wheeler Car &amp; Auto Riksha provided as per number of persons</span>
+                  <span>4-Wheeler Car &amp; Auto Riksha available by group size</span>
                 </div>
 
                 {/* Timings info */}
@@ -448,7 +330,7 @@ export default function HomePage() {
                   Travelling with Family or a Larger Group?
                 </h4>
                 <p style={{ fontSize: "0.875rem", color: "#64748b", margin: 0 }}>
-                  For visiting all places, <strong>4-wheeler car service (Taxi / Cab) is provided along with rickshaws</strong> as per the respected number of persons in your group.
+                  For visiting all places, we arrange <strong>4-wheeler cars (Taxi / Cab) as well as auto-rickshaws</strong> based on the number of persons in your group.
                 </p>
               </div>
             </div>
@@ -471,10 +353,10 @@ export default function HomePage() {
               <MessageCircle size={13} /> SIMPLE BOOKING PROCESS
             </span>
             <h2 className="section-title">
-              How WhatsApp Pre-Formatted Booking Works
+              How Booking Works
             </h2>
             <p className="section-subtitle" style={{ margin: "0 auto" }}>
-              Zero hassle, zero upfront payment. Send structured tour details directly via WhatsApp in 30 seconds.
+              No advance online payment required. Send your trip details directly on WhatsApp in under a minute.
             </p>
           </div>
 
@@ -540,10 +422,10 @@ export default function HomePage() {
                 2
               </div>
               <h3 style={{ fontSize: "1.15rem", fontWeight: 800, color: "#0f172a", marginBottom: "8px" }}>
-                System Prepares WhatsApp Text
+                Ready to Send on WhatsApp
               </h3>
               <p style={{ fontSize: "0.875rem", color: "#64748b", lineHeight: 1.6 }}>
-                Our website formats your request into a neat, polite WhatsApp message ready to send for instant driver confirmation (+91 99981 51725).
+                Your tour details open directly in WhatsApp so you can message Ashokbhai (+91 99981 51725) with one tap.
               </p>
             </div>
 
@@ -588,7 +470,7 @@ export default function HomePage() {
         <div className="container">
           <div style={{ textAlign: "center", maxWidth: "680px", margin: "0 auto 48px" }}>
             <span className="section-tag">
-              <ShieldCheck size={13} /> DWARKESH RIKSHA COMMITMENT
+              <ShieldCheck size={13} /> WHY TRAVEL WITH US
             </span>
             <h2 className="section-title">
               Why Pilgrims Choose Dwarkesh Riksha Service
@@ -605,35 +487,38 @@ export default function HomePage() {
               gap: "24px",
             }}
           >
-            {WHY_CHOOSE_US.map((item, idx) => (
-              <div
-                key={idx}
-                className="card-white"
-                style={{ padding: "28px 24px", borderRadius: "16px" }}
-              >
+            {WHY_CHOOSE_US.map((item, idx) => {
+              const IconComp = WHY_ICON_MAP[item.icon] || ShieldCheck;
+              return (
                 <div
-                  style={{
-                    width: "44px",
-                    height: "44px",
-                    borderRadius: "10px",
-                    backgroundColor: "#fffbeb",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    marginBottom: "16px",
-                    border: "1px solid #fef3c7",
-                  }}
+                  key={idx}
+                  className="card-white"
+                  style={{ padding: "28px 24px", borderRadius: "16px" }}
                 >
-                  <Sparkles size={20} color="#d97706" />
+                  <div
+                    style={{
+                      width: "44px",
+                      height: "44px",
+                      borderRadius: "10px",
+                      backgroundColor: "#fffbeb",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      marginBottom: "16px",
+                      border: "1px solid #fef3c7",
+                    }}
+                  >
+                    <IconComp size={20} color="#d97706" />
+                  </div>
+                  <h3 style={{ fontSize: "1.1rem", fontWeight: 800, color: "#0f172a", marginBottom: "8px" }}>
+                    {item.title}
+                  </h3>
+                  <p style={{ fontSize: "0.875rem", color: "#475569", lineHeight: 1.6 }}>
+                    {item.description}
+                  </p>
                 </div>
-                <h3 style={{ fontSize: "1.1rem", fontWeight: 800, color: "#0f172a", marginBottom: "8px" }}>
-                  {item.title}
-                </h3>
-                <p style={{ fontSize: "0.875rem", color: "#475569", lineHeight: 1.6 }}>
-                  {item.description}
-                </p>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>
@@ -731,7 +616,7 @@ export default function HomePage() {
               marginBottom: "10px",
             }}
           >
-            START YOUR HOLY DWARKA PILGRIMAGE
+            PLAN YOUR VISIT
           </span>
           <h2 style={{ fontSize: "2.2rem", fontWeight: 900, color: "#0f172a", marginBottom: "12px" }}>
             Ready to Explore Devbhumi Dwarka &amp; Somnath?

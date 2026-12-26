@@ -23,12 +23,16 @@ export default function SomnathDarshanPage() {
     <div style={{ backgroundColor: "#ffffff" }}>
       {/* HEADER SECTION */}
       <section
+        className="somnath-hero-section"
         style={{
           position: "relative",
           backgroundColor: "#f0f9ff",
           borderBottom: "1px solid #e0f2fe",
-          padding: "68px 0 55px",
+          padding: "68px 0 60px",
           textAlign: "center",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
           overflow: "hidden",
         }}
       >
@@ -37,9 +41,9 @@ export default function SomnathDarshanPage() {
           style={{
             position: "absolute",
             inset: 0,
-            backgroundImage: "url('/hero-bg-3.jpg')",
+            backgroundImage: "url('/hero-bg-3.webp')",
             backgroundSize: "cover",
-            backgroundPosition: "center 48%",
+            backgroundPosition: "center 35%",
             backgroundRepeat: "no-repeat",
             opacity: 0.78,
             pointerEvents: "none",
@@ -94,7 +98,7 @@ export default function SomnathDarshanPage() {
             </h1>
 
             <p style={{ fontSize: "1.05rem", color: "#475569", lineHeight: 1.65, maxWidth: "720px", margin: "0 auto 24px" }}>
-              Journey from Dwarka along the coastal highway through Porbandar to the first Jyotirlinga of Lord Shiva at Prabhas Patan, Somnath. For visiting all places, <strong>comfortable 4-wheeler car service (Taxi / Cab) as well as auto-rickshaw are provided as per the respected number of persons</strong> in your family.
+              Journey from Dwarka along the coastal highway through Porbandar to the first Jyotirlinga at Prabhas Patan, Somnath. Both <strong>4-wheeler cars (Taxi / Cab) and auto-rickshaws</strong> are available based on your family or group size.
             </p>
 
             {/* Departure Slots Centered */}
@@ -154,7 +158,7 @@ export default function SomnathDarshanPage() {
             >
               <Car size={22} color="#0369a1" style={{ flexShrink: 0 }} />
               <div style={{ fontSize: "0.85rem", color: "#0369a1", lineHeight: 1.5 }}>
-                <strong>Long-Distance Transit:</strong> For visiting Somnath and places along the route, <strong>4-wheeler car service (Taxi/Cab) is provided along with rickshaw</strong> as per the respected number of persons in your family.
+                <strong>Vehicle Options:</strong> For Somnath and stops along the route, we provide <strong>4-wheeler cars (Taxi/Cab) and auto-rickshaws</strong> based on your group size.
               </div>
             </div>
 
@@ -166,7 +170,7 @@ export default function SomnathDarshanPage() {
                 style={{ padding: "14px 28px", fontSize: "0.95rem", borderRadius: "12px" }}
               >
                 <MessageCircle size={18} />
-                Book Somnath Darshan (Pop-up)
+                Book Somnath Darshan
               </button>
               <a
                 href={`tel:+91${OWNER_INFO.phone.replace(/\s+/g, "")}`}
@@ -369,7 +373,7 @@ export default function SomnathDarshanPage() {
               Ready to Book Somnath Darshan?
             </h3>
             <p style={{ fontSize: "0.95rem", color: "#475569", marginBottom: "24px", maxWidth: "560px", margin: "0 auto 24px" }}>
-              Departures daily at 07:30 AM, 09:30 AM, and 03:30 PM. Book in seconds via our instant pop-up.
+              Departures daily at 07:30 AM, 09:30 AM, and 03:30 PM. Message us on WhatsApp or call directly to book.
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "12px" }}>
               <button
@@ -378,7 +382,7 @@ export default function SomnathDarshanPage() {
                 style={{ padding: "14px 28px", fontSize: "1rem", borderRadius: "12px" }}
               >
                 <MessageCircle size={18} />
-                Book via WhatsApp Pop-up
+                Book on WhatsApp
               </button>
               <a
                 href={`tel:+91${OWNER_INFO.phone.replace(/\s+/g, "")}`}
@@ -392,6 +396,17 @@ export default function SomnathDarshanPage() {
           </div>
         </div>
       </section>
+
+      <style jsx>{`
+        .somnath-hero-section {
+          min-height: 540px;
+        }
+        @media (min-width: 860px) {
+          .somnath-hero-section {
+            min-height: clamp(600px, calc(100svh - 98px), 840px);
+          }
+        }
+      `}</style>
     </div>
   );
 }

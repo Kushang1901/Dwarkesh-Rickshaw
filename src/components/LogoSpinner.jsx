@@ -102,6 +102,7 @@ export default function LogoSpinner({
             alt="Dwarkesh Logo"
             width={logoSize}
             height={logoSize}
+            decoding="async"
             style={{
               width: "100%",
               height: "100%",

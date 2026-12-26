@@ -95,12 +95,12 @@ export const metadata = {
         type: "image/jpeg",
       },
       {
-        url: "/logo.jpg",
-        secureUrl: `${SITE_URL}/logo.jpg`,
+        url: "/logo.webp",
+        secureUrl: `${SITE_URL}/logo.webp`,
         width: 1024,
         height: 1024,
         alt: "Dwarkesh Riksha Official Logo",
-        type: "image/jpeg",
+        type: "image/webp",
       },
     ],
   },
@@ -193,7 +193,7 @@ export default function RootLayout({ children }) {
         <link
           rel="preload"
           as="image"
-          href="/hero-bg-sketch.webp"
+          href="/hero-section/1.webp"
           type="image/webp"
           fetchPriority="high"
         />

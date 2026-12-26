@@ -40,7 +40,7 @@ export default function DwarkaDarshanPage() {
           style={{
             position: "absolute",
             inset: 0,
-            backgroundImage: "url('/hero-bg-2.jpg')",
+            backgroundImage: "url('/hero-bg-2.webp')",
             backgroundSize: "cover",
             backgroundPosition: "center 28%",
             backgroundRepeat: "no-repeat",
@@ -78,7 +78,7 @@ export default function DwarkaDarshanPage() {
               }}
             >
               <Sparkles size={13} color="#d97706" />
-              <span>DWARKESH RIKSHA OFFICIAL TOUR</span>
+              <span>LOCAL SIGHTSEEING TOUR</span>
             </div>
 
             <h1
@@ -97,7 +97,7 @@ export default function DwarkaDarshanPage() {
             </h1>
 
             <p style={{ fontSize: "1.05rem", color: "#475569", lineHeight: 1.65, maxWidth: "720px", margin: "0 auto 24px" }}>
-              Comprehensive 5.5-hour local pilgrimage covering Lord Shiva&apos;s Jyotirling, Krishna&apos;s island residence, ancient queens&apos; temples, and certified Blue Flag beach with our experienced local drivers. For visiting all places, <strong>both Auto Rickshaw and 4-Wheeler Car services are provided as per the respected number of persons</strong> in your family.
+              A 5.5-hour local pilgrimage covering Lord Shiva&apos;s Jyotirling, Krishna&apos;s island residence, ancient temples, and Shivrajpur Beach with our local drivers. Both <strong>Auto Rickshaw and 4-Wheeler Car options</strong> are available based on your family or group size.
             </p>
 
             {/* Shift cards centered */}
@@ -207,7 +207,7 @@ export default function DwarkaDarshanPage() {
             >
               <Car size={22} color="#166534" style={{ flexShrink: 0 }} />
               <div style={{ fontSize: "0.85rem", color: "#166534", lineHeight: 1.5 }}>
-                <strong>Vehicle Provision:</strong> For visiting all 8 places, <strong>4-wheeler car service (Taxi/Cab) is provided along with rickshaw</strong> as per the respected number of persons in your family or group.
+                <strong>Vehicle Options:</strong> For visiting all 8 places, we provide <strong>auto-rickshaws and 4-wheeler cars (Taxi/Cab)</strong> based on the number of persons in your family or group.
               </div>
             </div>
 
@@ -219,7 +219,7 @@ export default function DwarkaDarshanPage() {
                 style={{ padding: "14px 28px", fontSize: "0.95rem", borderRadius: "12px" }}
               >
                 <MessageCircle size={18} />
-                Book Dwarka Darshan (Pop-up)
+                Book Dwarka Darshan
               </button>
               <a
                 href={`tel:+91${OWNER_INFO.phone.replace(/\s+/g, "")}`}
@@ -276,6 +276,8 @@ export default function DwarkaDarshanPage() {
                   <img
                     src={shrine.image}
                     alt={`${shrine.name} - ${shrine.nameHindi}`}
+                    loading="lazy"
+                    decoding="async"
                     style={{
                       width: "100%",
                       height: "100%",
@@ -689,7 +691,7 @@ export default function DwarkaDarshanPage() {
               Ready to Book Your Dwarka Darshan Tour?
             </h3>
             <p style={{ fontSize: "0.95rem", color: "#64748b", marginBottom: "24px", maxWidth: "560px", margin: "0 auto 24px" }}>
-              Click below to choose your date &amp; shift in our quick pop-up, or call our team directly.
+              Click below to pick your date and shift, or give us a direct call.
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "12px" }}>
               <button
@@ -698,7 +700,7 @@ export default function DwarkaDarshanPage() {
                 style={{ padding: "14px 28px", fontSize: "1rem", borderRadius: "12px" }}
               >
                 <MessageCircle size={18} />
-                Book via WhatsApp Pop-up
+                Book on WhatsApp
               </button>
               <a
                 href={`tel:+91${OWNER_INFO.phone.replace(/\s+/g, "")}`}

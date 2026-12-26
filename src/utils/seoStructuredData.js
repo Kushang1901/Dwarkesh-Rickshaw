@@ -38,11 +38,11 @@ export function getBusinessSchema() {
       "Dwarka 4-Wheeler Car Rental",
     ],
     url: SITE_URL,
-    logo: `${SITE_URL}/logo.jpg`,
+    logo: `${SITE_URL}/logo.webp`,
     image: [
-      `${SITE_URL}/logo.jpg`,
+      `${SITE_URL}/logo.webp`,
       `${SITE_URL}/og-image.jpg`,
-      `${SITE_URL}/hero-bg-2.jpg`,
+      `${SITE_URL}/hero-bg-2.webp`,
     ],
     description:
       "Official website of Dwarkesh Riksha Service by Ashokbhai Chavda at Teen Batti Chowk, Dwarka, Gujarat. Providing complete 8 sacred places Dwarka Darshan and coastal Somnath Darshan tours with Auto Rickshaw and 4-Wheeler Car options.",

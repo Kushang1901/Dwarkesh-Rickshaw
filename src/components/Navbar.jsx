@@ -127,6 +127,7 @@ export default function Navbar() {
               alt="Dwarkesh Riksha & Tour Service Logo"
               width={40}
               height={40}
+              decoding="async"
               style={{
                 width: "100%",
                 height: "100%",
@@ -263,6 +264,8 @@ export default function Navbar() {
                   alt="Dwarkesh Logo"
                   width={34}
                   height={34}
+                  loading="lazy"
+                  decoding="async"
                   style={{
                     width: "34px",
                     height: "34px",
@@ -407,7 +410,7 @@ export default function Navbar() {
                 </div>
                 <div style={{ fontSize: "0.75rem", color: "#15803d", fontWeight: 600, borderTop: "1px dashed #e2e8f0", paddingTop: "8px", marginTop: "2px", display: "flex", alignItems: "center", gap: "6px" }}>
                   <Car size={14} color="#15803d" />
-                  <span>Riksha &amp; 4-Wheeler as per number of persons</span>
+                  <span>Riksha &amp; 4-Wheeler based on group size</span>
                 </div>
               </div>
 
@@ -428,7 +431,7 @@ export default function Navbar() {
                   }}
                 >
                   <MessageCircle size={18} />
-                  <span>Book on WhatsApp (Pop-up)</span>
+                  <span>Book on WhatsApp</span>
                 </button>
 
                 <a

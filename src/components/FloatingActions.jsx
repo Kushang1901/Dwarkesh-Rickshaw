@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
-import { ArrowUp, MessageCircle, Phone, X, Sparkles, Check, Send, Car, Calendar } from "lucide-react";
+import { ArrowUp, MessageCircle, Phone, X, Car, Calendar, MapPin, Compass, Sun } from "lucide-react";
 import { OWNER_INFO, DWARKA_DARSHAN } from "@/data/toursData";
 import { buildQuickWhatsAppUrl } from "@/utils/whatsapp";
 import { useBooking } from "@/context/BookingContext";
@@ -158,7 +158,7 @@ export default function FloatingActions() {
                 display: "inline-block",
               }}
             />
-            <span>Tour Help &amp; Inquiries 🙏</span>
+            <span>Tour Help &amp; Inquiries</span>
             <X
               size={14}
               color="#94a3b8"
@@ -215,7 +215,7 @@ export default function FloatingActions() {
                       border: "2px solid #ffffff",
                     }}
                   >
-                    🛺
+                    <Car size={20} color="#b45309" />
                   </div>
                   {/* Green Online Dot */}
                   <span
@@ -277,13 +277,14 @@ export default function FloatingActions() {
                 }}
               >
                 <p style={{ fontSize: "0.875rem", color: "#0f172a", lineHeight: 1.5, margin: 0 }}>
-                  <strong>Jai Dwarkadhish! 🙏</strong>
+                  <strong>Jai Dwarkadhish!</strong>
                 </p>
                 <p style={{ fontSize: "0.85rem", color: "#334155", lineHeight: 1.55, marginTop: "6px", marginBottom: "8px" }}>
                   We provide <strong>Auto Riksha &amp; 4-Wheeler Car</strong> service for Dwarka (8 spots) &amp; Somnath tours. How would you like to connect?
                 </p>
-                <div style={{ fontSize: "0.75rem", color: "#64748b" }}>
-                  📍 Pickup: Teen Batti Chowk, Railway Stn or Hotel
+                <div style={{ fontSize: "0.75rem", color: "#64748b", display: "flex", alignItems: "center", gap: "4px" }}>
+                  <MapPin size={12} color="#d97706" />
+                  <span>Pickup: Teen Batti Chowk, Railway Stn or Hotel</span>
                 </div>
               </div>
 
@@ -361,6 +362,9 @@ export default function FloatingActions() {
                       fontWeight: 600,
                       cursor: "pointer",
                       transition: "all 0.15s",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: "4px",
                     }}
                     onMouseEnter={(e) => {
                       e.currentTarget.style.backgroundColor = "#fffbeb";
@@ -371,7 +375,7 @@ export default function FloatingActions() {
                       e.currentTarget.style.borderColor = "#cbd5e1";
                     }}
                   >
-                    🛺 Dwarka 8 Places
+                    <Compass size={12} color="#d97706" /> Dwarka 8 Places
                   </button>
 
                   <button
@@ -386,6 +390,9 @@ export default function FloatingActions() {
                       fontWeight: 600,
                       cursor: "pointer",
                       transition: "all 0.15s",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: "4px",
                     }}
                     onMouseEnter={(e) => {
                       e.currentTarget.style.backgroundColor = "#fffbeb";
@@ -396,7 +403,7 @@ export default function FloatingActions() {
                       e.currentTarget.style.borderColor = "#cbd5e1";
                     }}
                   >
-                    🌅 Somnath Coastal Tour
+                    <Sun size={12} color="#0284c7" /> Somnath Coastal Tour
                   </button>
 
                   <button
@@ -411,6 +418,9 @@ export default function FloatingActions() {
                       fontWeight: 600,
                       cursor: "pointer",
                       transition: "all 0.15s",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: "4px",
                     }}
                     onMouseEnter={(e) => {
                       e.currentTarget.style.backgroundColor = "#fffbeb";
@@ -421,7 +431,7 @@ export default function FloatingActions() {
                       e.currentTarget.style.borderColor = "#cbd5e1";
                     }}
                   >
-                    🚗 4-Wheeler Car Option
+                    <Car size={12} color="#15803d" /> 4-Wheeler Car Option
                   </button>
                 </div>
               </div>

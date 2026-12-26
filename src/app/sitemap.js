@@ -13,9 +13,9 @@ const ROUTE_CONFIG = {
     priority: 1.0,
     images: [
       `${SITE_URL}/og-image.jpg`,
-      `${SITE_URL}/logo.jpg`,
+      `${SITE_URL}/logo.webp`,
       `${SITE_URL}/hero-bg-sketch.webp`,
-      `${SITE_URL}/hero-bg-2.jpg`,
+      `${SITE_URL}/hero-bg-2.webp`,
       ...DWARKA_CENTRAL_SHRINES.filter((p) => p.image).map(
         (p) => `${SITE_URL}${p.image}`
       ),
@@ -44,7 +44,7 @@ const ROUTE_CONFIG = {
   "/contact": {
     changeFrequency: "monthly",
     priority: 0.85,
-    images: [`${SITE_URL}/og-image.jpg`, `${SITE_URL}/logo.jpg`],
+    images: [`${SITE_URL}/og-image.jpg`, `${SITE_URL}/logo.webp`],
   },
 };
 

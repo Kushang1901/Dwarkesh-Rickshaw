@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { Clock, MapPin, CheckCircle2, Sparkles } from "lucide-react";
 import { useBooking } from "@/context/BookingContext";
 
@@ -8,6 +8,13 @@ export default function PlaceCard({ place, tourTitle = "Dwarka Darshan", index }
   const { openBooking } = useBooking();
   const [imageLoaded, setImageLoaded] = useState(false);
   const [imageError, setImageError] = useState(false);
+  const imgRef = useRef(null);
+
+  useEffect(() => {
+    if (imgRef.current && imgRef.current.complete && imgRef.current.naturalWidth > 0) {
+      setImageLoaded(true);
+    }
+  }, [place.image]);
 
   const hasImage = place.image && !imageError;
 
@@ -56,9 +63,11 @@ export default function PlaceCard({ place, tourTitle = "Dwarka Darshan", index }
           )}
 
           <img
+            ref={imgRef}
             src={place.image}
             alt={`${place.name} - ${place.nameHindi || ""} Dwarka Darshan`}
             loading="lazy"
+            decoding="async"
             onLoad={() => setImageLoaded(true)}
             onError={() => setImageError(true)}
             style={{
@@ -66,7 +75,7 @@ export default function PlaceCard({ place, tourTitle = "Dwarka Darshan", index }
               height: "100%",
               objectFit: "cover",
               display: "block",
-              transition: "transform 0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+              transition: "transform 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease",
               opacity: imageLoaded ? 1 : 0,
             }}
             onMouseEnter={(e) => {
