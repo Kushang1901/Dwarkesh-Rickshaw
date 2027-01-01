@@ -189,7 +189,7 @@ export default function Footer() {
           }}
         >
           <p>
-            © 2026 {OWNER_INFO.businessName}. All rights reserved. Developed by{" "}
+            © 2027 {OWNER_INFO.businessName}. All rights reserved. Developed by{" "}
             <a
               href="https://kushangacharya.vercel.app"
               target="_blank"
